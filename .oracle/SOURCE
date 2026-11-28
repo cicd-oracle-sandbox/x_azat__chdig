@@ -1,0 +1,4 @@
+upstream: https://github.com/azat/chdig
+commit: 8e72cfc0afd4836f109b5d787ce928336bc70793
+license: MIT
+Unmodified snapshot except that .github/workflows was emptied and .github/dependabot.yml was removed (so Dependabot does not open PRs in the sandbox).
